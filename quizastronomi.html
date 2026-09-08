@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bab 1: Quiz Astronomy</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', sans-serif;
+            line-height: 1.8;
+            margin: 0;
+            padding: 20px;
+            background-color: #0b0f19;
+            color: #e2e8f0;
+            text-align: center;
+        }
+        .container {
+            max-width: 700px;
+            margin: 0 auto;
+            padding-top: 40px;
+        }
+        h1 {
+            color: #f43f5e;
+            font-size: 2.2rem;
+            border-bottom: 2px solid #1e293b;
+            padding-bottom: 10px;
+        }
+        p {
+            font-size: 1.1rem;
+            color: #94a3b8;
+        }
+        .tombol-kuis {
+            display: inline-block;
+            padding: 15px 30px;
+            background-color: #38bdf8;
+            color: #0b0f19;
+            border: none;
+            border-radius: 8px;
+            font-weight: bold;
+            font-size: 1.1rem;
+            cursor: pointer;
+            margin-top: 20px;
+            box-shadow: 0 4px 14px rgba(56, 189, 248, 0.3);
+        }
+        /* KODE CSS TOMBOL KEMBALI YANG BARU */
+        .tombol-kembali {
+            display: inline-block;
+            background-color: #1e293b;
+            color: #f43f5e;
+            padding: 10px 20px;
+            text-decoration: none;
+            border-radius: 6px;
+            border: 1px solid #f43f5e;
+            font-weight: bold;
+            margin-top: 50px;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <h1>🌌 Uji Kemampuan Astronomimu</h1>
+        <p>Kamu sudah mempelajari Bab 1 tentang Tata Surya. Sekarang, mari uji seberapa kuat ingatanmu dengan menjawab 5 pertanyaan singkat berikut!</p>
+        
+        <!-- Tombol untuk memicu fungsi JavaScript -->
+        <button class="tombol-kuis" onclick="mulaiKuis()">🎯 Mulai Kuis Isian</button>
+        
+        <br>
+        <!-- KODE HTML TOMBOL KEMBALI YANG BARU -->
+        <a href="index.html" class="tombol-kembali">⬅ Kembali ke Beranda</a>
+    </div>
+
+    <!-- Sistem Logika Kuis JavaScript -->
+    <script>
+        function mulaiKuis() {
+            let skor = 0;
+            let totalSoal = 5;
+
+            alert("Kuis akan dimulai! Ketik jawabanmu dengan teliti ya.");
+
+            // Soal 1
+            let soal1 = prompt("Soal 1:\nBerapa jumlah planet utama di Tata Surya kita?\n(Isi dengan angka, contoh: 8)");
+            if (soal1 !== null && soal1.trim() === "8") {
+                skor++;
+                alert("🎉 Benar!");
+            } else {
+                alert("❌ Salah! Jawabannya adalah 8.");
+            }
+
+            // Soal 2
+            let soal2 = prompt("Soal 2:\nApa nama planet yang paling dekat dengan Matahari?");
+            if (soal2 !== null && soal2.trim().toLowerCase() === "merkurius") {
+                skor++;
+                alert("🎉 Benar!");
+            } else {
+                alert("❌ Salah! Jawabannya adalah Merkurius.");
+            }
+
+            // Soal 3
+            let soal3 = prompt("Soal 3:\nPlanet apa yang terkenal dengan julukan 'Planet Merah'?");
+            if (soal3 !== null && soal3.trim().toLowerCase() === "mars") {
+                skor++;
+                alert("🎉 Benar!");
+            } else {
+                alert("❌ Salah! Jawabannya adalah Mars.");
+            }
+
+            // Soal 4
+            let soal4 = prompt("Soal 4:\nApa nama planet terbesar di Tata Surya kita?");
+            if (soal4 !== null && (soal4.trim().toLowerCase() === "yupiter" || soal4.trim().toLowerCase() === "jupiter")) {
+                skor++;
+                alert("🎉 Benar!");
+            } else {
+                alert("❌ Salah! Jawabannya adalah Jupiter.");
+            }
+
+            // Soal 5
+            let soal5 = prompt("Soal 5:\nPusat dari sistem Tata Surya kita adalah...\n(Petunjuk: Sebuah bintang raksasa yang sangat panas)");
+            if (soal5 !== null && (soal5.trim().toLowerCase() === "matahari" || soal5.trim().toLowerCase() === "mata hari")) {
+                skor++;
+                alert("🎉 Benar!");
+            } else {
+                alert("❌ Salah! Jawabannya adalah Matahari.");
+            }
+
+            // Hasil Akhir Kuis
+            alert("🏁 Kuis Selesai!\n\nSkor kamu: " + skor + " dari " + totalSoal + " soal benar.\nTerima kasih sudah mencoba!");
+        }
+    </script>
+
+</body>
+</html>
+
+
+          
